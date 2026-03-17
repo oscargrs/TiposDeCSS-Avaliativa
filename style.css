@@ -1,0 +1,13 @@
+.container {
+  margin: 20px;
+  width: 500px;
+  height: fit-content;
+  padding: 2em;
+  background: aliceblue;
+  border: 2px solid purple;
+  border-radius: 25px;
+}
+
+span {
+  color: navy;
+}
